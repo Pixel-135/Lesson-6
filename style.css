@@ -1,0 +1,33 @@
+body {
+    Background-color:pink;
+    Background-image:Linear-gradient(to bottom,purple,pink);
+Background-repeat:no-repeat;
+}
+.page-header{
+    background-image:linear-gradient(to bottom,Cyan,white);
+    border-radious:13px;
+color:beige
+}
+.fact-card {
+background-color:purple;
+border-radious:13px;
+color:white;
+}
+.fact-card h2{
+    color:white;
+}
+.star {
+    width: 60px;
+    height: 60px;
+    background-color: yellow;
+    border-radius: 50%;
+    animation:twinkle 2s infinite alternate
+}
+@keyframes twinkle{
+    from { background-color:yellow; }
+    to { background-color:white; }
+}
+.footer-text{
+text-aline:center;
+color:coral;
+}

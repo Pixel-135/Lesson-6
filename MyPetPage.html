@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pet Card</title>
+    <style>
+        .top-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: rgb(250, 160, 250);
+            color:white;
+            padding: 14px 20px;
+        }
+        .pet-info {
+            font-size: 18px;
+            color:slateblue;
+        }
+        .special-note {
+            position: relative;
+            left:30px;
+            background-color: lightgreen;
+            padding: 14px 20px;
+            font-family: italic;
+        }
+        .list-item {
+            background-color: lightyellow;
+            border: 2px solid skyblue;
+            padding: 14px 20px;
+            margin: 5px 0
+        }
+        .body {
+            font-family: italic;
+            width: 1000px;
+            padding-top: 500px;
+            border: 2px solid;
+            background-color: pink;
+        }
+         .pet-card {
+            border: 2px solid pink;
+            background-color: lightyellow;
+         }
+         .badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: lightgreen;
+            padding-top: 5px 10px;
+            border: 2px solid green;
+        }
+        .section-label {
+            position: sticky;
+            top: 0;
+            background-color: lightblue;
+            padding: 14px 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">Pixie - My pet rabbit</div>
+    <h1>Meet My Pet Pixie!</h1>
+    <h2>Static</h2>
+    <div class="pet-info">Color: White</div>
+    <div class="pet-info">Age: 1 year</div>
+    <div class="pet-info">Species: Rabbit</div>
+    <h2>Relative</h2>
+    <div class="special-note">Pet of the month!</div>
+    <div class="pet-card">
+        <h2>Absolute</h2>
+        <p>Pixie: White, 1 year old, rabbit</p>
+    <div class="badge">Adopted</div>
+    </div>
+    <h2>Sticky</h2>
+    <div class="section-label">More pets available!</div>
+    <div class="list-item">Lily - Golden Retriever, 2 years old</div>
+    <div class="list-item">Max - German Shepherd, 3 years old</div>
+    <div class="list-item">Bella - Siamese Cat, 3 years old</div>
+    <div class="list-item">Charlie - Parrot, 1 year old</div>
+    <div class="list-item">Daisy - Hamster, 6 months old</div>
+</body>
+</html>
