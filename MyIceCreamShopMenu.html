@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Starlight Dream Creamery - Full Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f3e8ff;
+      text-align: center;
+      color: #3b1d5e;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      color: #6b21a8;
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+    h1 + p {
+      color: #4c1d95;
+      font-weight: bold;
+      font-size: 18px;
+      background-color: #e9d5ff;
+      padding: 12px;
+      border-radius: 12px;
+      width: 520px;
+      margin: 0 auto 15px auto;
+      border: 2px solid #c084fc;
+    }
+    /* First-Letter Pseudo-Element */
+    .shop-description::first-letter {
+      font-size: 40px;
+      color: #c026d3;
+      font-weight: bold;
+    }
+    .shop-description {
+      width: 540px;
+      margin: 0 auto 25px auto;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .menu-box {
+      width: 520px;
+      background-color: white;
+      border: 3px solid #a855f7;
+      border-radius: 18px;
+      margin: 25px auto;
+      padding: 25px;
+      box-shadow: 0 6px 18px rgba(107, 33, 168, 0.15);
+    }
+      h2 {
+      color: #7e22ce;
+      font-size: 26px;
+      border-bottom: 2px dashed #d8b4fe;
+      padding-bottom: 10px;
+      margin-top: 0;
+    }
+    .section-note {
+      font-size: 14px;
+      color: #6b21a8;
+      font-style: italic;
+      margin-bottom: 15px;
+    }
+    ul {
+      padding: 0;
+    }
+    ul > li {
+      list-style: none;
+      background-color: #faf5ff;
+      color: #581c87;
+      font-size: 17px;
+      font-weight: bold;
+      margin: 12px 0;
+      padding: 14px;
+      border-radius: 12px;
+      border: 2px solid #d8b4fe;
+      transition: 0.3s;
+    }
+    ul > li:nth-child(4) {
+      background-color: #fef3c7;
+      color: #92400e;
+      border: 3px solid #f59e0b;
+    }
+    .sundae-list > li:nth-child(2) {
+      background-color: #fce7f3;
+      color: #9d174d;
+      border: 3px solid #ec4899;
+    }
+    /* Hover Pseudo-Class */
+    ul > li:hover {
+      background-color: #9333ea;
+      color: white;
+      cursor: pointer;
+      transform: scale(1.04);
+    }
+    .item-desc {
+      display: block;
+      font-size: 13px;
+      font-weight: normal;
+      margin-top: 5px;
+      opacity: 0.85;
+    }
+    .badge {
+      background-color: #f59e0b;
+      color: white;
+      font-size: 12px;
+      padding: 3px 8px;
+      border-radius: 8px;
+      margin-left: 6px;
+    }
+    .pink-badge {
+      background-color: #ec4899;
+      color: white;
+      font-size: 12px;
+      padding: 3px 8px;
+      border-radius: 8px;
+      margin-left: 6px;
+    }
+    button {
+      background-color: #6b21a8;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      padding: 14px 30px;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+    button:hover {
+      background-color: #c026d3;
+      transform: scale(1.05);
+    }
+    .footer-box {
+      width: 520px;
+      margin: 25px auto;
+      padding: 15px;
+      background-color: #e9d5ff;
+      border-radius: 15px;
+      font-size: 14px;
+      color: #4c1d95;
+      border: 2px solid #c084fc;
+    }
+  </style>
+</head>
+<body>
+  <h1>Starlight Dream Creamery</h1>
+  <p>Welcome to Sweet Clouds &amp; Magical Scoops!</p>
+  <p class="shop-description">
+    Step into a pastel wonderland where every scoop is churned with dreamy flavours, shimmering sprinkles, and cloud-soft sweetness crafted fresh every single day.
+  </p>
+  <div class="menu-box">
+    <h2>Tonight's Dream Flavours</h2>
+    <p class="section-note">Available in Single Scoop (₹90) or Double Scoop (₹160)</p>
+    <ul>
+      <li>
+        Lavender Honey Cloud
+        <span class="item-desc">Soft floral lavender ice cream swirled with golden wildflower honey.</span>
+      </li>
+      <li>
+        Cotton Candy Sky
+        <span class="item-desc">Pastel pink and baby blue spun-sugar ice cream with marshmallow bits.</span>
+      </li>
+      <li>
+        Blueberry Moonbeam
+        <span class="item-desc">Creamy wild blueberry base with white chocolate star chunks.</span>
+      </li>
+      <li>
+        Golden Stardust Vanilla <span class="badge">DREAM SPECIAL</span>
+        <span class="item-desc">Madagascar vanilla bean topped with edible gold shimmer and caramel ribbons.</span>
+      </li>
+      <li>
+        Midnight Galaxy Choco
+        <span class="item-desc">Rich dark velvet chocolate with fudge brownies and cosmic sprinkles.</span>
+      </li>
+      <li>
+        Strawberry Dreamscape
+        <span class="item-desc">Fresh crushed strawberries folded into sweet whipped cream gelato.</span>
+      </li>
+      <li>
+        Pistachio Pastel Mist
+        <span class="item-desc">Roasted sweet pistachios blended into a silky, nutty green dream.</span>
+      </li>
+    </ul>
+    <button>Order a Scoop</button>
+  </div>
+  <div class="menu-box">
+    <h2>Signature Galaxy Sundaes</h2>
+    <p class="section-note">Served in a tall crystal glass with whipped cloud cream</p>
+    <ul class="sundae-list">
+      <li>
+        The Shooting Star Parfait — ₹220
+        <span class="item-desc">3 scoops of vanilla &amp; blueberry, hot berry compote, and waffle stars.</span>
+      </li>
+      <li>
+        Unicorn Cloud Castle — ₹250 <span class="pink-badge">MOST POPULAR</span>
+        <span class="item-desc">Cotton candy &amp; strawberry scoops, rainbow pearls, and a pink sugar cone crown.</span>
+      </li>
+      <li>
+        Eclipse Fudge Volcano — ₹240
+        <span class="item-desc">Midnight Galaxy Choco with warm melted dark chocolate and brownie cubes.</span>
+      </li>
+      <li>
+        Moonlight Caramel Float — ₹190
+        <span class="item-desc">Golden Stardust Vanilla floating in chilled creamy vanilla soda.</span>
+      </li>
+    </ul>
+    <button>Order a Sundae</button>
+  </div>
+  <div class="menu-box">
+    <h2>Cones &amp; Magical Toppings</h2>
+    <p class="section-note">Customize your dream creation (+₹30 each)</p>
+    <ul>
+      <li>Pink Waffle Cone with Rainbow Sprinkles</li>
+      <li>Chocolate-Dipped Midnight Waffle Bowl</li>
+      <li>Mini Cloud Marshmallows &amp; Whipped Cream</li>
+      <li>Edible Glitter Stars &amp; Crushed Oreo Dust</li>
+      <li>Warm Butterscotch or Strawberry Drizzle</li>
+    </ul>
+    <button>Customize My Order</button>
+  </div>
+  <div class="footer-box">
+    <strong>Open Daily:</strong> 12:00 PM – 11:30 PM<br>
+    <strong>Location:</strong> 42 Cloudberry Lane, Dreamland District
+  </div>
+</body>
+</html>
